@@ -1,0 +1,106 @@
+{
+ "scenes": [
+  {
+   "id": "n3dv_cut_roasted_beef",
+   "label": "Cut roasted beef",
+   "dataset": "N3DV",
+   "frames": 300,
+   "mb": 132.6
+  },
+  {
+   "id": "n3dv_sear_steak",
+   "label": "Sear steak",
+   "dataset": "N3DV",
+   "frames": 300,
+   "mb": 106.2
+  },
+  {
+   "id": "mr_discussion",
+   "label": "Discussion",
+   "dataset": "Meet Room",
+   "frames": 300,
+   "mb": 162.0
+  },
+  {
+   "id": "mr_trimming",
+   "label": "Trimming",
+   "dataset": "Meet Room",
+   "frames": 300,
+   "mb": 125.9
+  },
+  {
+   "id": "mr_vrheadset",
+   "label": "VR headset",
+   "dataset": "Meet Room",
+   "frames": 300,
+   "mb": 105.2
+  },
+  {
+   "id": "pan_seq0",
+   "label": "Sequence 1",
+   "dataset": "CMU Panoptic",
+   "frames": 300,
+   "mb": 242.6,
+   "href": "../4d-demo-2/#pan-seq0"
+  },
+  {
+   "id": "pan_seq3",
+   "label": "Sequence 2",
+   "dataset": "CMU Panoptic",
+   "frames": 300,
+   "mb": 351.9,
+   "href": "../4d-demo-2/#pan-seq3"
+  },
+  {
+   "id": "pan_seq4",
+   "label": "Sequence 3",
+   "dataset": "CMU Panoptic",
+   "frames": 300,
+   "mb": 342.7,
+   "href": "../4d-demo-2/#pan-seq4"
+  },
+  {
+   "id": "selfcap_bike1",
+   "label": "Bike 1",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 31.3
+  },
+  {
+   "id": "selfcap_bike2",
+   "label": "Bike 2",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 49.3
+  },
+  {
+   "id": "selfcap_corgi1",
+   "label": "Corgi 1",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 51.7
+  },
+  {
+   "id": "selfcap_corgi2",
+   "label": "Corgi 2",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 57.8
+  },
+  {
+   "id": "selfcap_dance1",
+   "label": "Dance 1",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 59.7
+  },
+  {
+   "id": "selfcap_dance2",
+   "label": "Dance 2",
+   "dataset": "SelfCap",
+   "frames": 59,
+   "mb": 60.6
+  }
+ ],
+ "elsewhere": "on the second page"
+}
